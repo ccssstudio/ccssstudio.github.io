@@ -26,11 +26,11 @@ h2 { font-size:1.05em; letter-spacing:.14em; text-transform:uppercase; color:var
 .game h3 { margin:0 0 4px; font-size:1.5em; }
 .game p { margin:0 0 14px; color:var(--muted); }
 .stores { display:flex; flex-wrap:wrap; gap:10px; }
-/* Placeholders: swap for the official badges once each store is live */
-.soon { display:inline-flex; flex-direction:column; justify-content:center; min-width:150px; height:48px; padding:0 16px; border-radius:10px;
-  background:rgba(0,0,0,.35); border:1.5px dashed rgba(255,255,255,.35); color:#fff; text-decoration:none; line-height:1.15; }
-.soon small { font-size:.68em; color:var(--muted); letter-spacing:.05em; }
-.soon b { font-size:1em; }
+.store { display:inline-flex; flex-direction:column; justify-content:center; min-width:150px; height:52px; padding:0 18px; border-radius:12px;
+  background:#000; border:1.5px solid rgba(255,255,255,.45); color:#fff; text-decoration:none; text-align:left; line-height:1.15; }
+.store:hover, .store:focus-visible { border-color:var(--gold); }
+.store small { font-size:.72em; color:var(--muted); }
+.store b { font-size:1.1em; }
 .links { margin-top:14px; font-size:.92em; color:var(--muted); }
 .social { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin:34px 0 8px; }
 .social a { color:#fff; text-decoration:none; padding:9px 16px; border-radius:999px; background:rgba(255,255,255,.08); }
@@ -49,11 +49,11 @@ footer { text-align:center; color:var(--muted); font-size:.85em; margin-top:26px
   <img src="img/gravity-tilt-icon.png" alt="Gravity Tilt icon">
   <div>
     <h3>Gravity Tilt</h3>
-    <p>Swipe to tilt the board: every block slides until it hits something, and the red cube must stop on the gold star. 70 handmade puzzles and a new Daily Challenge every day.</p>
+    <p>Swipe to tilt the board: every block slides until it hits something, and the red cube must stop on the gold star. 100+ handmade puzzles and a new Daily Challenge every day.</p>
     <div class="stores">
-      <!-- STORE-BADGES: replace each placeholder with the official badge + store link at launch -->
-      <span class="soon"><small>COMING SOON ON THE</small><b>App Store</b></span>
-      <span class="soon"><small>COMING SOON ON</small><b>Google Play</b></span>
+      <!-- STORE-BADGES -->
+      <a class="store" href="https://apps.apple.com/app/id6838153173"><small>Download on the</small><b>App Store</b></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.ccssstudio.gravitytilt"><small>Get it on</small><b>Google Play</b></a>
     </div>
     <div class="links"><a href="gravity-tilt-privacy/">Privacy policy</a></div>
   </div>
